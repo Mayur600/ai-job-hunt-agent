@@ -1,0 +1,9 @@
+google-genai
+python-dotenv
+langgraph
+fastapi
+uvicorn
+streamlit
+pypdf
+sqlalchemy
+apscheduler
